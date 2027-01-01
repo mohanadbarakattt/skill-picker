@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-label="Skill picker: one prompt in, the right skill out">
+  <rect width="960" height="240" rx="16" fill="#f6f5f1"/>
+  <text x="56" y="100" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#1d1c1a">Skill picker</text>
+  <text x="56" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#55524b">Points Claude to the right skill, command or repo for each prompt.</text>
+  <rect x="56" y="172" width="170" height="36" rx="18" fill="#e4e1d8"/>
+  <text x="141" y="196" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1d1c1a">your prompt</text>
+  <path d="M240 190 H300" stroke="#8a857a" stroke-width="2.5" fill="none"/>
+  <path d="M294 184 L302 190 L294 196" stroke="#8a857a" stroke-width="2.5" fill="none"/>
+  <rect x="306" y="172" width="200" height="36" rx="18" fill="#2f6f5e"/>
+  <text x="406" y="196" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#ffffff">free search first</text>
+  <path d="M520 190 H580" stroke="#8a857a" stroke-width="2.5" fill="none"/>
+  <path d="M574 184 L582 190 L574 196" stroke="#8a857a" stroke-width="2.5" fill="none"/>
+  <rect x="586" y="172" width="318" height="36" rx="18" fill="#e4e1d8"/>
+  <text x="745" y="196" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1d1c1a">one to three hints for Claude</text>
+</svg>
