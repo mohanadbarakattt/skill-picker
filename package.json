@@ -5,11 +5,15 @@
   "type": "module",
   "private": true,
   "license": "MIT",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "test": "node --test",
     "sheet": "node src/sheet.mjs",
     "install-hook": "node src/install.mjs",
-    "remove-hook": "node src/install.mjs --remove"
+    "remove-hook": "node src/install.mjs --remove",
+    "repos": "node src/repos.mjs",
+    "list": "node src/list.mjs"
   }
 }
