@@ -90,7 +90,7 @@ Put only the settings you want to change in `~/.skill-picker/config.json`:
 
 `repos.json` holds well-known repos the picker can suggest. Each entry has a field, tags, a description, stars and a licence. `node src/repos.mjs` refreshes the facts from GitHub with the `gh` program. `node src/list.mjs` writes the readable list.
 
-**[LIST.md](LIST.md)** has all 255 repos in 25 fields, one line each, with stars and licence.
+**[LIST.md](LIST.md)** has all 258 repos in 25 fields, one line each, with stars and licence.
 
 | Field | Repos |
 |---|---:|
