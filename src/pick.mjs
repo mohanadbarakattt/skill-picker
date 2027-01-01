@@ -38,12 +38,14 @@ function program(c) {
   const npm = join(process.env.APPDATA ?? '', 'npm', 'node_modules', '@anthropic-ai', 'claude-code', 'bin', 'claude.exe')
   return [join(homedir(), '.local', 'bin', process.platform === 'win32' ? 'claude.exe' : 'claude'), ...process.platform === 'win32' ? [npm] : []].find(existsSync) ?? 'claude'
 }
+/** Claude Code says this instead of an answer when its own login has run out. */
+export const signedOut = text => /failed to authenticate|claude auth login|please run \/login|not logged in/i.test(String(text ?? ''))
 /** One question to Haiku through the person's own Claude: no tools, no hooks, no saved session. */
 export const haiku = (c, { system, text }) => new Promise(done => {
   const exe = program(c), p = spawn(exe, ['-p', '--model', c.model, '--effort', 'low', '--safe-mode', '--tools', '', '--strict-mcp-config', '--no-session-persistence', '--output-format', 'text', '--system-prompt', system], { cwd: tmpdir(), env: { ...process.env, SKILL_PICKER_OFF: '1' }, stdio: ['pipe', 'pipe', 'ignore'], windowsHide: true })
   let out = '', over = false; const end = v => { if (!over) { over = true; clearTimeout(t); done(v) } }
   const t = setTimeout(() => { if (process.platform === 'win32' && p.pid) spawnSync('taskkill', ['/pid', String(p.pid), '/t', '/f'], { stdio: 'ignore', windowsHide: true }); else p.kill('SIGKILL'); end(null) }, c.wait * 1000)
-  p.on('error', () => end(null)); p.stdout.on('data', d => { out += d }); p.on('close', code => end(code === 0 ? out : null)); p.stdin.on('error', () => {}); p.stdin.end(text)
+  p.on('error', () => end(null)); p.stdout.on('data', d => { out += d }); p.on('close', code => end(code === 0 || signedOut(out) ? out : null)); p.stdin.on('error', () => {}); p.stdin.end(text)
 })
 const today = () => new Date().toLocaleDateString('en-CA')
 /** Counts before asking, so that several sessions at once cannot run far past the limit. */
@@ -55,8 +57,8 @@ export async function pick(prompt, { sheet, c, asker = haiku, may = allowed }) {
   if (sure(found, prompt, sheet)) return { how: 'search', picks: [found[0].i] }
   if (!c.haiku) return { how: 'search only', picks: [] }
   if (!may(c)) return { how: 'daily limit', picks: [] }
-  const r = parse(await asker(c, ask(sheet, found, prompt, c.max)), sheet, c.max)
-  return r ? { how: 'haiku', picks: r } : { how: 'no answer', picks: [] }
+  const said = await asker(c, ask(sheet, found, prompt, c.max)), r = parse(said, sheet, c.max)
+  return r ? { how: 'haiku', picks: r } : { how: signedOut(said) ? 'signed out' : 'no answer', picks: [] }
 }
 export function tell(items) {
   const line = x => x.kind === 'repo' ? `- repo ${x.name}: ${x.about} (${x.at})` : `- ${x.kind} ${x.name}: ${x.about} (file: ${x.at})`
@@ -69,6 +71,8 @@ async function main() {
   if (Date.now() - Date.parse(sheet.made ?? 0) > 7 * 864e5) spawn(process.execPath, [fileURLToPath(new URL('./sheet.mjs', import.meta.url))], { detached: true, stdio: 'ignore', windowsHide: true }).unref()
   let raw = ''; for await (const d of process.stdin) raw += d
   const input = JSON.parse(raw), r = await pick(String(input.prompt ?? ''), { sheet, c })
+  // A login that ran out would otherwise look like "nothing fits" for ever. Say it once a day.
+  if (r.how === 'signed out') { const st = load('state.json', {}); if (st.told !== today()) { save('state.json', { ...st, told: today() }); process.stdout.write(JSON.stringify({ systemMessage: 'Skill picker: the Claude command line is signed out, so Haiku cannot answer. Run: claude auth login' })) } return }
   // Say each thing once in a conversation.
   const s = load('seen.json', {}), id = String(input.session_id ?? ''), seen = s[id] ?? [], items = r.picks.map(i => sheet.items[i]).filter(x => !seen.includes(x.name)); if (!items.length) return
   save('seen.json', Object.fromEntries([...Object.entries(s).filter(([k]) => k !== id).slice(-40), [id, [...seen, ...items.map(x => x.name)]]]))

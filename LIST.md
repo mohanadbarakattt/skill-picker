@@ -1,19 +1,31 @@
 # Repo list
 
-229 repos in 25 fields. Made by `node src/list.mjs` from `repos.json`; do not edit by hand.
+254 repos in 25 fields. Made by `node src/list.mjs` from `repos.json`; do not edit by hand.
 
 Stars and licences are as GitHub showed them when the list was last refreshed with `node src/repos.mjs`. "see repo" means the licence is custom or not one GitHub names; read the repo.
 
-## Coding agents, skills and developer tools (31)
+## Coding agents, skills and developer tools (43)
 
-- [obra/superpowers](https://github.com/obra/superpowers) · 346,756 stars · MIT · An agentic skills framework & software development methodology that works.
+- [morluto/rea](https://github.com/morluto/rea) · 519,039 stars · MIT · Reverse engineering skill: studies how any app behaves, down to native binaries, and helps rebuild the idea
+- [mattpocock/skills](https://github.com/mattpocock/skills) · 364,298 stars · MIT · Everyday engineering skills for coding agents, from Matt Pocock's own setup
+- [obra/superpowers](https://github.com/obra/superpowers) · 346,826 stars · MIT · An agentic skills framework & software development methodology that works.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) · 332,962 stars · MIT · Everything for a coding agent in one setup: skills, memory, security and research-first development
+- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) · 244,425 stars · none stated · One CLAUDE.md file of rules that stop a coding agent from overbuilding and guessing
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) · 238,495 stars · MIT · The open source coding agent.
-- [anthropics/skills](https://github.com/anthropics/skills) · 214,175 stars · none stated · Public repository for Agent Skills
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) · 223,601 stars · MIT · Makes a coding agent write less code: the laziest senior developer in the room
+- [anthropics/skills](https://github.com/anthropics/skills) · 214,210 stars · none stated · Public repository for Agent Skills
+- [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) · 179,424 stars · MIT · A full team of ready AI agent roles: design, marketing, engineering, support and more
+- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) · 167,880 stars · Apache-2.0 · Turns a codebase with its docs, database and PDFs into a knowledge graph you can ask
 - [langgenius/dify](https://github.com/langgenius/dify) · 164,063 stars · Apache-2.0 · Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
 - [anthropics/claude-code](https://github.com/anthropics/claude-code) · 161,167 stars · none stated · Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
+- [garrytan/gstack](https://github.com/garrytan/gstack) · 146,768 stars · MIT · Review, QA, a guard against destructive commands, and pull requests with evidence
 - [openai/codex](https://github.com/openai/codex) · 140,930 stars · Apache-2.0 · Coding agent that runs in your terminal
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) · 129,841 stars · Apache-2.0 · Makes agent answers much shorter to save tokens
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · 127,795 stars · MIT · Production-grade engineering skills for coding agents
+- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) · 124,853 stars · Apache-2.0 · Remembers what your agent did and brings it back in the next session
 - [fastapi/fastapi](https://github.com/fastapi/fastapi) · 106,023 stars · MIT · FastAPI framework, high performance, easy to learn, fast to code, ready for production
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · 99,802 stars · MIT · A collection of MCP servers.
+- [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) · 98,623 stars · MIT · Turns any code into an interactive map you can explore, search and ask about
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) · 96,818 stars · MIT · 🙌 OpenHands: AI-Driven Development
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) · 93,350 stars · see repo · Model Context Protocol Reference Servers
 - [django/django](https://github.com/django/django) · 90,524 stars · BSD-3-Clause · The Web framework for perfectionists with deadlines.
@@ -38,15 +50,17 @@ Stars and licences are as GitHub showed them when the list was last refreshed wi
 - [mohanadbarakattt/claude-daily-builds](https://github.com/mohanadbarakattt/claude-daily-builds) · 0 stars · none stated · One genuinely useful Claude/Claude Code project shipped daily by an autonomous research->build->judge->publish pipeline
 - [mohanadbarakattt/reverse-engineering-skills](https://github.com/mohanadbarakattt/reverse-engineering-skills) · 0 stars · MIT · Your AI works out how code, a product, a file format or an API really behaves, and shows its proof.
 
-## Web and design (18)
+## Web and design (20)
 
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · 177,758 stars · MIT · Design skill with styles, palettes, fonts and UX rules for websites and apps
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) · 150,163 stars · MIT · DESIGN.md files of popular brand design systems, to give an agent a clear visual style
 - [vercel/next.js](https://github.com/vercel/next.js) · 144,244 stars · MIT · The React Framework
-- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) · 136,108 stars · MIT · Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
-- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · 134,890 stars · Apache-2.0 · The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) · 136,171 stars · MIT · Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · 134,971 stars · Apache-2.0 · The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 - [shadcn-ui/ui](https://github.com/shadcn-ui/ui) · 132,209 stars · MIT · Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.
 - [mrdoob/three.js](https://github.com/mrdoob/three.js) · 123,770 stars · MIT · JavaScript 3D Library.
 - [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) · 99,444 stars · MIT · A utility-first CSS framework for rapid UI development.
-- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) · 74,115 stars · MIT · Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) · 74,146 stars · MIT · Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 - [withastro/astro](https://github.com/withastro/astro) · 65,141 stars · see repo · The web framework for content-driven websites.
 - [motiondivision/motion](https://github.com/motiondivision/motion) · 38,041 stars · MIT · A modern animation library for React and JavaScript
 - [heydamir/unslop](https://github.com/heydamir/unslop) · 36,185 stars · CC-BY-4.0 · A Claude skill that turns vibecoded, AI-looking UI into a designed interface
@@ -59,12 +73,13 @@ Stars and licences are as GitHub showed them when the list was last refreshed wi
 - [superdesigndev/superdesign-skill](https://github.com/superdesigndev/superdesign-skill) · 1,237 stars · MIT · The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev
 - [mohanadbarakattt/website-skills](https://github.com/mohanadbarakattt/website-skills) · 0 stars · MIT · Your AI plans, writes, designs, builds and checks a website that does not look like a template.
 
-## Video and motion (22)
+## Video and motion (24)
 
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) · 151,688 stars · MIT · 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · 117,914 stars · Apache-2.0 · Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · 118,006 stars · Apache-2.0 · Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
 - [OpenCut-app/editor](https://github.com/OpenCut-app/editor) · 101,478 stars · MIT · The open-source CapCut alternative
 - [3b1b/manim](https://github.com/3b1b/manim) · 98,444 stars · MIT · Animation engine for explanatory math videos
+- [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) · 92,444 stars · AGPL-3.0 · Open-source video production with AI agents: plain words in, edited video out
 - [remotion-dev/remotion](https://github.com/remotion-dev/remotion) · 82,855 stars · see repo · 🎥 Make videos programmatically with React
 - [obsproject/obs-studio](https://github.com/obsproject/obs-studio) · 82,104 stars · GPL-2.0 · OBS Studio - Free and open source software for live streaming and screen recording
 - [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) · 71,440 stars · see repo · Mirror of https://git.ffmpeg.org/ffmpeg.git
@@ -77,6 +92,7 @@ Stars and licences are as GitHub showed them when the list was last refreshed wi
 - [Zulko/moviepy](https://github.com/Zulko/moviepy) · 15,484 stars · MIT · Video editing with Python
 - [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) · 8,290 stars · MIT · Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion
 - [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) · 2,603 stars · Apache-2.0 · Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer.
+- [fournarin/claymation](https://github.com/fournarin/claymation) · 2,239 stars · MIT · Clay stop-motion for three.js, with an agent skill: turns a drawing or a described scene into a clay film, all in code
 - [fahniazz/shorts-studio-skills](https://github.com/fahniazz/shorts-studio-skills) · 1,390 stars · MIT · Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.
 - [AgriciDaniel/claude-shorts](https://github.com/AgriciDaniel/claude-shorts) · 1,066 stars · MIT · Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping
 - [mohanadbarakattt/explainer-video-skills](https://github.com/mohanadbarakattt/explainer-video-skills) · 0 stars · MIT · One topic in, one short animated video out. Your AI draws it with code: no filming, no video credits.
@@ -121,9 +137,10 @@ Stars and licences are as GitHub showed them when the list was last refreshed wi
 - [dbt-labs/dbt](https://github.com/dbt-labs/dbt) · 14,394 stars · Apache-2.0 · dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications.
 - [simonw/datasette](https://github.com/simonw/datasette) · 11,872 stars · Apache-2.0 · An open source multi-tool for exploring and publishing data
 
-## Scraping (5)
+## Scraping (6)
 
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · 227,824 stars · AGPL-3.0 · Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) · 132,050 stars · MIT · Lets an agent search and read Twitter, Reddit, YouTube, GitHub and more from one command
 - [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) · 111,264 stars · BSD-3-Clause · 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
 - [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) · 89,669 stars · Apache-2.0 · Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.
 - [scrapy/scrapy](https://github.com/scrapy/scrapy) · 66,084 stars · BSD-3-Clause · Scrapy, a fast high-level web crawling & scraping framework for Python.
@@ -148,8 +165,9 @@ Stars and licences are as GitHub showed them when the list was last refreshed wi
 - [vitest-dev/vitest](https://github.com/vitest-dev/vitest) · 17,707 stars · MIT · Next generation testing framework powered by Vite.
 - [pytest-dev/pytest](https://github.com/pytest-dev/pytest) · 15,161 stars · MIT · The pytest framework makes it easy to write small tests, yet scales to support complex functional testing
 
-## Security (defensive) (14)
+## Security (defensive) (15)
 
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · 91,613 stars · MIT · Security audit of your own code in several steps, with each finding checked twice
 - [aquasecurity/trivy](https://github.com/aquasecurity/trivy) · 41,539 stars · Apache-2.0 · Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
 - [hashicorp/vault](https://github.com/hashicorp/vault) · 36,720 stars · see repo · A tool for secrets management, encryption as a service, and privileged access management
 - [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) · 34,742 stars · CC-BY-SA-4.0 · The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.
@@ -180,12 +198,17 @@ Stars and licences are as GitHub showed them when the list was last refreshed wi
 - [pulumi/pulumi](https://github.com/pulumi/pulumi) · 26,052 stars · Apache-2.0 · Pulumi - Infrastructure as Code in any programming language 🚀
 - [argoproj/argo-cd](https://github.com/argoproj/argo-cd) · 24,943 stars · Apache-2.0 · Declarative Continuous Deployment for Kubernetes
 
-## Documents and PDF (15)
+## Documents and PDF (20)
 
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) · 205,932 stars · MIT · Python tool for converting files and office documents to Markdown.
+- [tt-a1i/archify](https://github.com/tt-a1i/archify) · 116,606 stars · Apache-2.0 · Turns an idea, plan or codebase into an interactive diagram or a one-page answer
 - [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) · 100,448 stars · see repo · #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere
 - [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) · 95,269 stars · Apache-2.0 · Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.
+- [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) · 92,163 stars · MIT · AI job search agent: finds jobs, checks the fit and prepares applications
+- [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) · 88,020 stars · MIT · Turns documents or topics into real PowerPoint decks with native shapes and animations
+- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) · 85,072 stars · MIT · Editorial-quality diagrams made by coding agents
 - [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) · 78,183 stars · Apache-2.0 · Tesseract Open Source OCR Engine (main repository)
+- [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) · 77,551 stars · MIT · Job applications on your own machine: scores postings and tailors your CV
 - [docling-project/docling](https://github.com/docling-project/docling) · 72,681 stars · MIT · Get your documents ready for gen AI
 - [typst/typst](https://github.com/typst/typst) · 58,210 stars · Apache-2.0 · A markup-based typesetting system that is powerful and easy to learn.
 - [mozilla/pdf.js](https://github.com/mozilla/pdf.js) · 54,346 stars · Apache-2.0 · PDF Reader in JavaScript
@@ -198,8 +221,9 @@ Stars and licences are as GitHub showed them when the list was last refreshed wi
 - [py-pdf/pypdf](https://github.com/py-pdf/pypdf) · 10,355 stars · see repo · A pure-python PDF library capable of splitting, merging, cropping, and transforming the pages of PDF files
 - [quarto-dev/quarto-cli](https://github.com/quarto-dev/quarto-cli) · 6,328 stars · see repo · Open-source scientific and technical publishing system built on Pandoc.
 
-## Writing (7)
+## Writing (8)
 
+- [blader/humanizer](https://github.com/blader/humanizer) · 86,454 stars · MIT · Removes the signs of AI writing from a text
 - [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric) · 45,054 stars · MIT · Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.
 - [languagetool-org/languagetool](https://github.com/languagetool-org/languagetool) · 15,436 stars · LGPL-2.1 · Style and Grammar Checker for 25+ Languages
 - [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) · 14,514 stars · MIT · Removes 20+ patterns of AI slop from any piece of writing.
@@ -247,10 +271,11 @@ Stars and licences are as GitHub showed them when the list was last refreshed wi
 - [github/choosealicense.com](https://github.com/github/choosealicense.com) · 4,272 stars · MIT · A site to provide non-judgmental guidance on choosing a license for your open source project
 - [spdx/license-list-data](https://github.com/spdx/license-list-data) · 721 stars · none stated · Various data formats for the SPDX License List including RDFa, HTML, Text, and JSON
 
-## Research and science (10)
+## Research and science (11)
 
 - [huggingface/transformers](https://github.com/huggingface/transformers) · 170,594 stars · Apache-2.0 · 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.
 - [pytorch/pytorch](https://github.com/pytorch/pytorch) · 106,620 stars · see repo · Tensors and Dynamic neural networks in Python with strong GPU acceleration
+- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) · 89,285 stars · MIT · Researches what people said about a topic in the last 30 days on Reddit, X, YouTube and more
 - [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) · 66,063 stars · MIT · The simplest, fastest repository for training/finetuning medium-sized GPTs.
 - [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) · 39,909 stars · MIT · DSPy: The framework for programming—not prompting—language models
 - [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) · 38,741 stars · MIT · Vane is an AI-powered answering engine.
