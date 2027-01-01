@@ -1,6 +1,6 @@
 # Repo list
 
-254 repos in 25 fields. Made by `node src/list.mjs` from `repos.json`; do not edit by hand.
+258 repos in 25 fields. Made by `node src/list.mjs` from `repos.json`; do not edit by hand.
 
 Stars and licences are as GitHub showed them when the list was last refreshed with `node src/repos.mjs`. "see repo" means the licence is custom or not one GitHub names; read the repo.
 
@@ -73,7 +73,7 @@ Stars and licences are as GitHub showed them when the list was last refreshed wi
 - [superdesigndev/superdesign-skill](https://github.com/superdesigndev/superdesign-skill) · 1,237 stars · MIT · The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev
 - [mohanadbarakattt/website-skills](https://github.com/mohanadbarakattt/website-skills) · 0 stars · MIT · Your AI plans, writes, designs, builds and checks a website that does not look like a template.
 
-## Video and motion (24)
+## Video and motion (25)
 
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) · 151,688 stars · MIT · 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · 118,006 stars · Apache-2.0 · Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
@@ -95,6 +95,7 @@ Stars and licences are as GitHub showed them when the list was last refreshed wi
 - [fournarin/claymation](https://github.com/fournarin/claymation) · 2,239 stars · MIT · Clay stop-motion for three.js, with an agent skill: turns a drawing or a described scene into a clay film, all in code
 - [fahniazz/shorts-studio-skills](https://github.com/fahniazz/shorts-studio-skills) · 1,390 stars · MIT · Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.
 - [AgriciDaniel/claude-shorts](https://github.com/AgriciDaniel/claude-shorts) · 1,066 stars · MIT · Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping
+- [lefinehq/nakkash](https://github.com/lefinehq/nakkash) · 236 stars · Apache-2.0 · Motion graphics and launch films from a JSON scene, built for AI agents: ready skills for films, shots, charts and sound; renders without a browser and reads After Effects, Premiere and Lottie files
 - [mohanadbarakattt/explainer-video-skills](https://github.com/mohanadbarakattt/explainer-video-skills) · 0 stars · MIT · One topic in, one short animated video out. Your AI draws it with code: no filming, no video credits.
 - [mohanadbarakattt/video-engine](https://github.com/mohanadbarakattt/video-engine) · 0 stars · MIT · Edit videos by editing one JSON file. Skills and a small engine for any AI.
 - [mohanadbarakattt/video-studio-skills](https://github.com/mohanadbarakattt/video-studio-skills) · 0 stars · MIT · Run a small video studio on your own computer: study what works, direct the voice, make the music and post everywhere.
@@ -146,13 +147,14 @@ Stars and licences are as GitHub showed them when the list was last refreshed wi
 - [scrapy/scrapy](https://github.com/scrapy/scrapy) · 66,084 stars · BSD-3-Clause · Scrapy, a fast high-level web crawling & scraping framework for Python.
 - [apify/crawlee](https://github.com/apify/crawlee) · 26,899 stars · Apache-2.0 · Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for AI, LLMs, RAG, or GPTs. Download HTML, PDF, JPG, PNG, and other files from websites. Works with Puppeteer, Playwright, Cheerio, JSDOM, and raw HTTP. Both headful and headless mode. With proxy rotation.
 
-## Automation (5)
+## Automation (6)
 
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) · 216,196 stars · see repo · Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 - [browser-use/browser-use](https://github.com/browser-use/browser-use) · 124,802 stars · MIT · Stealth browser infrastructure for AI agents.
 - [activepieces/activepieces](https://github.com/activepieces/activepieces) · 26,420 stars · see repo · AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents
 - [temporalio/temporal](https://github.com/temporalio/temporal) · 25,369 stars · MIT · Temporal service
 - [node-red/node-red](https://github.com/node-red/node-red) · 24,063 stars · Apache-2.0 · Low-code programming for event-driven applications
+- [browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS) · 14,897 stars · AGPL-3.0 · The browser built for your agents
 
 ## Testing (8)
 
@@ -198,7 +200,7 @@ Stars and licences are as GitHub showed them when the list was last refreshed wi
 - [pulumi/pulumi](https://github.com/pulumi/pulumi) · 26,052 stars · Apache-2.0 · Pulumi - Infrastructure as Code in any programming language 🚀
 - [argoproj/argo-cd](https://github.com/argoproj/argo-cd) · 24,943 stars · Apache-2.0 · Declarative Continuous Deployment for Kubernetes
 
-## Documents and PDF (20)
+## Documents and PDF (21)
 
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) · 205,932 stars · MIT · Python tool for converting files and office documents to Markdown.
 - [tt-a1i/archify](https://github.com/tt-a1i/archify) · 116,606 stars · Apache-2.0 · Turns an idea, plan or codebase into an interactive diagram or a one-page answer
@@ -215,6 +217,7 @@ Stars and licences are as GitHub showed them when the list was last refreshed wi
 - [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) · 50,195 stars · GPL-3.0 · A community-supported open-source document management system: scan, index and archive all your documents
 - [jgm/pandoc](https://github.com/jgm/pandoc) · 47,467 stars · GPL-2.0 · Universal markup converter
 - [ocrmypdf/OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) · 35,659 stars · MPL-2.0 · OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched
+- [VERT-sh/VERT](https://github.com/VERT-sh/VERT) · 16,501 stars · AGPL-3.0 · The next-generation file converter. Open source, local and free
 - [documenso/documenso](https://github.com/documenso/documenso) · 16,244 stars · AGPL-3.0 · The Open Source DocuSign Alternative.
 - [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) · 16,067 stars · Apache-2.0 · Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models. Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.
 - [exceljs/exceljs](https://github.com/exceljs/exceljs) · 15,539 stars · MIT · Excel Workbook Manager
@@ -318,12 +321,13 @@ Stars and licences are as GitHub showed them when the list was last refreshed wi
 - [electron-userland/electron-builder](https://github.com/electron-userland/electron-builder) · 14,749 stars · MIT · A complete solution to package and build a ready for distribution Electron app with “auto update” support out of the box
 - [mohanadbarakattt/desktop-app-skills](https://github.com/mohanadbarakattt/desktop-app-skills) · 0 stars · MIT · Your AI plans, builds, tests and ships an app that works offline, and that other people's AI can use.
 
-## Productivity (5)
+## Productivity (6)
 
 - [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) · 138,426 stars · MIT · Virtual whiteboard for sketching hand-drawn like diagrams
 - [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) · 91,736 stars · MIT · Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown
 - [calcom/cal.diy](https://github.com/calcom/cal.diy) · 51,206 stars · MIT · Scheduling infrastructure for absolutely everyone.
 - [logseq/logseq](https://github.com/logseq/logseq) · 46,121 stars · AGPL-3.0 · A privacy-first, open-source platform for knowledge management and collaboration. Download link: http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV
+- [newdee/magpie](https://github.com/newdee/magpie) · 241 stars · see repo · Spotlight-style local search for your GitHub stars, local files, images and bookmarks. On-device
 - [mohanadbarakattt/cv-skill](https://github.com/mohanadbarakattt/cv-skill) · 0 stars · MIT · Your AI writes a CV from your real work, with the proof in bold, and checks the finished PDF.
 
 ## AI models and local inference (4)
