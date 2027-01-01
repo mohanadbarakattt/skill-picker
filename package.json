@@ -1,0 +1,15 @@
+{
+  "name": "skill-picker",
+  "version": "0.1.0",
+  "description": "Reads each prompt you send to Claude Code and points Claude to the right skill, command or repo.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "sheet": "node src/sheet.mjs",
+    "install-hook": "node src/install.mjs",
+    "remove-hook": "node src/install.mjs --remove"
+  }
+}
